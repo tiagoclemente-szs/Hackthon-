@@ -1,0 +1,16 @@
+{
+  "total_gaps": 5137,
+  "affected_listings": 1839,
+  "potential_revenue": 9154187.23,
+  "one_night_gaps": 3125,
+  "two_night_gaps": 2012,
+  "urgent_gaps": 5000,
+  "upcoming_gaps": 5666,
+  "avg_night_price": 1051.02,
+  "generated_at": "2026-04-01",
+  "period": "Out/2025 - Abr/2026",
+  "upcoming_listings": 1992,
+  "upcoming_revenue": 1193248,
+  "upcoming_with_competitor_data": 3987,
+  "upcoming_period": "Abr–Jul 2026"
+}
